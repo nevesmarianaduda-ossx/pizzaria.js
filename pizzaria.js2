@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obrigado pela preferência!</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f1e8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background-color: white;
+            width: 80%;
+            max-width: 450px;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 3px 10px #0002;
+        }
+
+        h1 {
+            color: #a83227;
+        }
+
+        h2 {
+            color: #6b4535;
+            font-size: 20px;
+        }
+
+        p {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .pizza {
+            font-size: 55px;
+        }
+
+        .final {
+            color: #a83227;
+            font-weight: bold;
+            margin-top: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        
+
+        <h1>Pedido realizado!</h1>
+
+        <h2>Muito obrigada pela preferência!</h2>
+
+        <p>
+            Foi um prazer preparar seu pedido.
+            Esperamos que você goste!
+        </p>
+
+        <p class="final">
+            Volte sempre!
+        </p>
+
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
+
